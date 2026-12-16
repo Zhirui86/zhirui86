@@ -143,8 +143,8 @@
     ],
     "recent": [],
     "recent_days": 7,
-    "recent_start": "2026-12-09",
-    "recent_end": "2026-12-15"
+    "recent_start": "2026-12-10",
+    "recent_end": "2026-12-16"
   },
   "token_stats": {
     "total_tokens": 2040644515,
@@ -2416,5 +2416,5 @@
       "sessions": 0
     }
   ],
-  "generated_at": "2026-12-15T09:00:04.849417+00:00"
+  "generated_at": "2026-12-16T09:00:04.158857+00:00"
 }
