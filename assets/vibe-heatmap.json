@@ -1,187 +1,58 @@
 {
   "source": "combined",
-  "year": 2026,
+  "year": 2027,
   "intensity_mode": "sessions",
   "summary": {
-    "active_minutes": 6885,
-    "active_days": 68,
-    "sessions": 26912,
-    "events": 80583,
-    "avg_minutes_per_active_day": 101.25,
-    "max_day_minutes": 494.17
+    "active_minutes": 0,
+    "active_days": 0,
+    "sessions": 0,
+    "events": 0,
+    "avg_minutes_per_active_day": 0.0,
+    "max_day_minutes": 0.0
   },
   "tool_stats": {
-    "overall": [
-      {
-        "source": "codex",
-        "label": "Codex",
-        "color": "#3b82f6",
-        "active_minutes": 5480.73,
-        "sessions": 19822,
-        "events": 73493,
-        "percent": 79.55,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          14,
-          24,
-          0,
-          0,
-          0,
-          0,
-          8,
-          0,
-          1089,
-          2508,
-          852,
-          676,
-          5315,
-          3148,
-          2862,
-          8241,
-          489,
-          929,
-          1084,
-          76,
-          0,
-          0,
-          0,
-          0,
-          0,
-          604,
-          0,
-          0,
-          0,
-          0,
-          0,
-          22991,
-          5328,
-          17255,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "source": "copilot",
-        "label": "GitHub Copilot",
-        "color": "#10b981",
-        "active_minutes": 1408.69,
-        "sessions": 7090,
-        "events": 7090,
-        "percent": 20.45,
-        "sparkline": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          933,
-          1227,
-          1862,
-          40,
-          223,
-          2635,
-          1,
-          0,
-          0,
-          169,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      }
-    ],
+    "overall": [],
     "recent": [],
     "recent_days": 7,
-    "recent_start": "2026-12-25",
-    "recent_end": "2026-12-31"
+    "recent_start": "2027-01-01",
+    "recent_end": "2027-01-01"
   },
   "token_stats": {
-    "total_tokens": 2040644515,
-    "total_billed": 1051587325,
-    "total_input": 1043285192,
-    "total_output": 8302133,
-    "cache_hit_pct": 48.67
+    "total_tokens": 0,
+    "total_billed": 0,
+    "total_input": 0,
+    "total_output": 0,
+    "cache_hit_pct": 0.0
   },
   "vibe_scorecard": {
     "total_messages": 0,
-    "total_tool_calls": 4467,
-    "longest_streak": 19,
+    "total_tool_calls": 0,
+    "longest_streak": 0,
     "longest_session_hours": 0.0,
     "peak_hour": 12,
     "personality": "Vibe Explorer",
-    "vibe_power": 290476
+    "vibe_power": 0
   },
   "badges": [
     {
       "id": "first_vibe",
       "name": "First Vibe",
-      "earned": true
+      "earned": false
     },
     {
       "id": "streak_3",
       "name": "3-Day Streak",
-      "earned": true
+      "earned": false
     },
     {
       "id": "streak_7",
       "name": "Week Warrior",
-      "earned": true
+      "earned": false
     },
     {
       "id": "streak_14",
       "name": "Fortnight Force",
-      "earned": true
+      "earned": false
     },
     {
       "id": "streak_30",
@@ -196,7 +67,7 @@
     {
       "id": "active_50",
       "name": "Fifty Days",
-      "earned": true
+      "earned": false
     },
     {
       "id": "active_200",
@@ -211,7 +82,7 @@
     {
       "id": "sessions_500",
       "name": "500 Sessions",
-      "earned": true
+      "earned": false
     },
     {
       "id": "multi_tool",
@@ -226,2195 +97,2195 @@
   ],
   "days": [
     {
-      "date": "2026-01-01",
+      "date": "2027-01-01",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-02",
+      "date": "2027-01-02",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-03",
+      "date": "2027-01-03",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-04",
+      "date": "2027-01-04",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-05",
+      "date": "2027-01-05",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-06",
+      "date": "2027-01-06",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-07",
+      "date": "2027-01-07",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-08",
+      "date": "2027-01-08",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-09",
+      "date": "2027-01-09",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-10",
+      "date": "2027-01-10",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-11",
+      "date": "2027-01-11",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-12",
+      "date": "2027-01-12",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-13",
+      "date": "2027-01-13",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-14",
+      "date": "2027-01-14",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-15",
+      "date": "2027-01-15",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-16",
+      "date": "2027-01-16",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-17",
+      "date": "2027-01-17",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-18",
+      "date": "2027-01-18",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-19",
+      "date": "2027-01-19",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-20",
+      "date": "2027-01-20",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-21",
+      "date": "2027-01-21",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-22",
+      "date": "2027-01-22",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-23",
+      "date": "2027-01-23",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-24",
+      "date": "2027-01-24",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-25",
+      "date": "2027-01-25",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-26",
+      "date": "2027-01-26",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-27",
+      "date": "2027-01-27",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-28",
+      "date": "2027-01-28",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-29",
+      "date": "2027-01-29",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-30",
+      "date": "2027-01-30",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-01-31",
+      "date": "2027-01-31",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-01",
+      "date": "2027-02-01",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-02",
+      "date": "2027-02-02",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-03",
+      "date": "2027-02-03",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-04",
+      "date": "2027-02-04",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-05",
+      "date": "2027-02-05",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-06",
+      "date": "2027-02-06",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-07",
+      "date": "2027-02-07",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-08",
+      "date": "2027-02-08",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-09",
+      "date": "2027-02-09",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-10",
+      "date": "2027-02-10",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-11",
+      "date": "2027-02-11",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-12",
+      "date": "2027-02-12",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-13",
+      "date": "2027-02-13",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-14",
+      "date": "2027-02-14",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-15",
+      "date": "2027-02-15",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-16",
+      "date": "2027-02-16",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-17",
+      "date": "2027-02-17",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-18",
+      "date": "2027-02-18",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-19",
+      "date": "2027-02-19",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-20",
+      "date": "2027-02-20",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-21",
+      "date": "2027-02-21",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-22",
+      "date": "2027-02-22",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-23",
+      "date": "2027-02-23",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-24",
+      "date": "2027-02-24",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-25",
+      "date": "2027-02-25",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-26",
+      "date": "2027-02-26",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-27",
+      "date": "2027-02-27",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-02-28",
+      "date": "2027-02-28",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-01",
+      "date": "2027-03-01",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-02",
+      "date": "2027-03-02",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-03",
+      "date": "2027-03-03",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-04",
-      "active_minutes": 19.49,
-      "events": 14,
-      "sessions": 2
+      "date": "2027-03-04",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-03-05",
-      "active_minutes": 24.09,
-      "events": 24,
-      "sessions": 2
+      "date": "2027-03-05",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-03-06",
+      "date": "2027-03-06",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-07",
+      "date": "2027-03-07",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-08",
+      "date": "2027-03-08",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-09",
+      "date": "2027-03-09",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-10",
+      "date": "2027-03-10",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-11",
+      "date": "2027-03-11",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-12",
+      "date": "2027-03-12",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-13",
+      "date": "2027-03-13",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-14",
+      "date": "2027-03-14",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-15",
+      "date": "2027-03-15",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-16",
+      "date": "2027-03-16",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-17",
+      "date": "2027-03-17",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-18",
+      "date": "2027-03-18",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-19",
+      "date": "2027-03-19",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-20",
+      "date": "2027-03-20",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-21",
+      "date": "2027-03-21",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-22",
+      "date": "2027-03-22",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-23",
+      "date": "2027-03-23",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-24",
+      "date": "2027-03-24",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-25",
+      "date": "2027-03-25",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-26",
+      "date": "2027-03-26",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-27",
+      "date": "2027-03-27",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-28",
+      "date": "2027-03-28",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-29",
+      "date": "2027-03-29",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-30",
+      "date": "2027-03-30",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-03-31",
+      "date": "2027-03-31",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-01",
+      "date": "2027-04-01",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-02",
+      "date": "2027-04-02",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-03",
+      "date": "2027-04-03",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-04",
+      "date": "2027-04-04",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-05",
+      "date": "2027-04-05",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-06",
+      "date": "2027-04-06",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-07",
+      "date": "2027-04-07",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-08",
+      "date": "2027-04-08",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-09",
+      "date": "2027-04-09",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-10",
+      "date": "2027-04-10",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-11",
+      "date": "2027-04-11",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-12",
+      "date": "2027-04-12",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-13",
+      "date": "2027-04-13",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-14",
-      "active_minutes": 181.69,
-      "events": 680,
-      "sessions": 674
+      "date": "2027-04-14",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-04-15",
-      "active_minutes": 75.81,
-      "events": 261,
-      "sessions": 261
+      "date": "2027-04-15",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-04-16",
+      "date": "2027-04-16",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-17",
+      "date": "2027-04-17",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-18",
+      "date": "2027-04-18",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-19",
-      "active_minutes": 121.87,
-      "events": 813,
-      "sessions": 813
+      "date": "2027-04-19",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-04-20",
+      "date": "2027-04-20",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-21",
-      "active_minutes": 45.33,
-      "events": 141,
-      "sessions": 141
+      "date": "2027-04-21",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-04-22",
-      "active_minutes": 65.47,
-      "events": 273,
-      "sessions": 273
+      "date": "2027-04-22",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-04-23",
-      "active_minutes": 216.22,
-      "events": 636,
-      "sessions": 636
+      "date": "2027-04-23",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-04-24",
-      "active_minutes": 27.34,
-      "events": 81,
-      "sessions": 81
+      "date": "2027-04-24",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-04-25",
-      "active_minutes": 48.93,
-      "events": 192,
-      "sessions": 192
+      "date": "2027-04-25",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-04-26",
+      "date": "2027-04-26",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-27",
+      "date": "2027-04-27",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-04-28",
-      "active_minutes": 38.07,
-      "events": 274,
-      "sessions": 274
+      "date": "2027-04-28",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-04-29",
-      "active_minutes": 112.17,
-      "events": 1768,
-      "sessions": 685
+      "date": "2027-04-29",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-04-30",
-      "active_minutes": 67.37,
-      "events": 1685,
-      "sessions": 44
+      "date": "2027-04-30",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-01",
-      "active_minutes": 28.65,
-      "events": 863,
-      "sessions": 6
+      "date": "2027-05-01",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-02",
+      "date": "2027-05-02",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-05-03",
+      "date": "2027-05-03",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-05-04",
+      "date": "2027-05-04",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-05-05",
+      "date": "2027-05-05",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-05-06",
+      "date": "2027-05-06",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-05-07",
+      "date": "2027-05-07",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-05-08",
-      "active_minutes": 45.39,
-      "events": 191,
-      "sessions": 14
+      "date": "2027-05-08",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-09",
+      "date": "2027-05-09",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-05-10",
+      "date": "2027-05-10",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-05-11",
-      "active_minutes": 57.92,
-      "events": 451,
-      "sessions": 231
+      "date": "2027-05-11",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-12",
-      "active_minutes": 10.73,
-      "events": 91,
-      "sessions": 4
+      "date": "2027-05-12",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-13",
-      "active_minutes": 24.89,
-      "events": 342,
-      "sessions": 2
+      "date": "2027-05-13",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-14",
-      "active_minutes": 14.73,
-      "events": 92,
-      "sessions": 4
+      "date": "2027-05-14",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-15",
-      "active_minutes": 195.43,
-      "events": 1197,
-      "sessions": 971
+      "date": "2027-05-15",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-16",
-      "active_minutes": 60.13,
-      "events": 390,
-      "sessions": 390
+      "date": "2027-05-16",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-17",
-      "active_minutes": 4.64,
-      "events": 22,
-      "sessions": 22
+      "date": "2027-05-17",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-18",
-      "active_minutes": 220.09,
-      "events": 1187,
-      "sessions": 1187
+      "date": "2027-05-18",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-19",
-      "active_minutes": 11.92,
-      "events": 139,
-      "sessions": 71
+      "date": "2027-05-19",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-20",
-      "active_minutes": 23.92,
-      "events": 284,
-      "sessions": 4
+      "date": "2027-05-20",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-21",
-      "active_minutes": 14.01,
-      "events": 277,
-      "sessions": 3
+      "date": "2027-05-21",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-22",
-      "active_minutes": 79.18,
-      "events": 1104,
-      "sessions": 8
+      "date": "2027-05-22",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-23",
-      "active_minutes": 138.44,
-      "events": 1274,
-      "sessions": 9
+      "date": "2027-05-23",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-24",
-      "active_minutes": 66.49,
-      "events": 656,
-      "sessions": 13
+      "date": "2027-05-24",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-25",
-      "active_minutes": 89.5,
-      "events": 734,
-      "sessions": 26
+      "date": "2027-05-25",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-26",
-      "active_minutes": 84.52,
-      "events": 635,
-      "sessions": 4
+      "date": "2027-05-26",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-27",
-      "active_minutes": 104.47,
-      "events": 636,
-      "sessions": 2
+      "date": "2027-05-27",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-28",
-      "active_minutes": 257.16,
-      "events": 2354,
-      "sessions": 4
+      "date": "2027-05-28",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-29",
-      "active_minutes": 68.9,
-      "events": 344,
-      "sessions": 4
+      "date": "2027-05-29",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-05-30",
+      "date": "2027-05-30",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-05-31",
+      "date": "2027-05-31",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-01",
-      "active_minutes": 58.2,
-      "events": 450,
-      "sessions": 10
+      "date": "2027-06-01",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-02",
+      "date": "2027-06-02",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-03",
+      "date": "2027-06-03",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-04",
-      "active_minutes": 21.03,
-      "events": 249,
-      "sessions": 5
+      "date": "2027-06-04",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-05",
+      "date": "2027-06-05",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-06",
+      "date": "2027-06-06",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-07",
+      "date": "2027-06-07",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-08",
-      "active_minutes": 91.03,
-      "events": 1162,
-      "sessions": 4
+      "date": "2027-06-08",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-09",
-      "active_minutes": 190.67,
-      "events": 1376,
-      "sessions": 2
+      "date": "2027-06-09",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-10",
-      "active_minutes": 12.21,
-      "events": 75,
-      "sessions": 1
+      "date": "2027-06-10",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-11",
-      "active_minutes": 98.56,
-      "events": 1371,
-      "sessions": 2
+      "date": "2027-06-11",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-12",
+      "date": "2027-06-12",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-13",
-      "active_minutes": 8.32,
-      "events": 76,
-      "sessions": 1
+      "date": "2027-06-13",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-14",
+      "date": "2027-06-14",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-15",
-      "active_minutes": 494.17,
-      "events": 6027,
-      "sessions": 182
+      "date": "2027-06-15",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-16",
-      "active_minutes": 125.53,
-      "events": 936,
-      "sessions": 5
+      "date": "2027-06-16",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-17",
+      "date": "2027-06-17",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-18",
+      "date": "2027-06-18",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-19",
+      "date": "2027-06-19",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-20",
+      "date": "2027-06-20",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-21",
+      "date": "2027-06-21",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-22",
-      "active_minutes": 57.0,
-      "events": 443,
-      "sessions": 181
+      "date": "2027-06-22",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-23",
-      "active_minutes": 7.57,
-      "events": 46,
-      "sessions": 21
+      "date": "2027-06-23",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-24",
+      "date": "2027-06-24",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-25",
+      "date": "2027-06-25",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-06-26",
-      "active_minutes": 68.05,
-      "events": 452,
-      "sessions": 155
+      "date": "2027-06-26",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-27",
-      "active_minutes": 46.06,
-      "events": 406,
-      "sessions": 175
+      "date": "2027-06-27",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-28",
-      "active_minutes": 9.92,
-      "events": 17,
-      "sessions": 3
+      "date": "2027-06-28",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-29",
-      "active_minutes": 4.67,
-      "events": 20,
-      "sessions": 7
+      "date": "2027-06-29",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-06-30",
+      "date": "2027-06-30",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-01",
-      "active_minutes": 9.53,
-      "events": 34,
-      "sessions": 9
+      "date": "2027-07-01",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-07-02",
+      "date": "2027-07-02",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-03",
+      "date": "2027-07-03",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-04",
+      "date": "2027-07-04",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-05",
-      "active_minutes": 52.22,
-      "events": 312,
-      "sessions": 101
+      "date": "2027-07-05",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-07-06",
-      "active_minutes": 141.36,
-      "events": 772,
-      "sessions": 288
+      "date": "2027-07-06",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-07-07",
+      "date": "2027-07-07",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-08",
+      "date": "2027-07-08",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-09",
+      "date": "2027-07-09",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-10",
+      "date": "2027-07-10",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-11",
+      "date": "2027-07-11",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-12",
-      "active_minutes": 18.15,
-      "events": 76,
-      "sessions": 27
+      "date": "2027-07-12",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-07-13",
+      "date": "2027-07-13",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-14",
+      "date": "2027-07-14",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-15",
+      "date": "2027-07-15",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-16",
+      "date": "2027-07-16",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-17",
+      "date": "2027-07-17",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-18",
+      "date": "2027-07-18",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-19",
+      "date": "2027-07-19",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-20",
+      "date": "2027-07-20",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-21",
+      "date": "2027-07-21",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-22",
+      "date": "2027-07-22",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-23",
+      "date": "2027-07-23",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-24",
+      "date": "2027-07-24",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-25",
+      "date": "2027-07-25",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-26",
+      "date": "2027-07-26",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-27",
+      "date": "2027-07-27",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-28",
+      "date": "2027-07-28",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-29",
+      "date": "2027-07-29",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-30",
+      "date": "2027-07-30",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-07-31",
+      "date": "2027-07-31",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-01",
+      "date": "2027-08-01",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-02",
+      "date": "2027-08-02",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-03",
+      "date": "2027-08-03",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-04",
+      "date": "2027-08-04",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-05",
+      "date": "2027-08-05",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-06",
+      "date": "2027-08-06",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-07",
+      "date": "2027-08-07",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-08",
+      "date": "2027-08-08",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-09",
+      "date": "2027-08-09",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-10",
+      "date": "2027-08-10",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-11",
+      "date": "2027-08-11",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-12",
+      "date": "2027-08-12",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-13",
+      "date": "2027-08-13",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-14",
+      "date": "2027-08-14",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-15",
+      "date": "2027-08-15",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-16",
+      "date": "2027-08-16",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-17",
+      "date": "2027-08-17",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-18",
+      "date": "2027-08-18",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-19",
+      "date": "2027-08-19",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-20",
+      "date": "2027-08-20",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-21",
+      "date": "2027-08-21",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-22",
+      "date": "2027-08-22",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-23",
+      "date": "2027-08-23",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-24",
-      "active_minutes": 48.43,
-      "events": 430,
-      "sessions": 279
+      "date": "2027-08-24",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-08-25",
-      "active_minutes": 38.79,
-      "events": 174,
-      "sessions": 123
+      "date": "2027-08-25",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-08-26",
+      "date": "2027-08-26",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-27",
+      "date": "2027-08-27",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-28",
+      "date": "2027-08-28",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-29",
+      "date": "2027-08-29",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-30",
+      "date": "2027-08-30",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-08-31",
+      "date": "2027-08-31",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-01",
+      "date": "2027-09-01",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-02",
+      "date": "2027-09-02",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-03",
+      "date": "2027-09-03",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-04",
+      "date": "2027-09-04",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-05",
+      "date": "2027-09-05",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-06",
+      "date": "2027-09-06",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-07",
+      "date": "2027-09-07",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-08",
+      "date": "2027-09-08",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-09",
+      "date": "2027-09-09",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-10",
+      "date": "2027-09-10",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-11",
+      "date": "2027-09-11",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-12",
+      "date": "2027-09-12",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-13",
+      "date": "2027-09-13",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-14",
+      "date": "2027-09-14",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-15",
+      "date": "2027-09-15",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-16",
+      "date": "2027-09-16",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-17",
+      "date": "2027-09-17",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-18",
+      "date": "2027-09-18",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-19",
+      "date": "2027-09-19",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-20",
+      "date": "2027-09-20",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-21",
+      "date": "2027-09-21",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-22",
+      "date": "2027-09-22",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-23",
+      "date": "2027-09-23",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-24",
+      "date": "2027-09-24",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-25",
+      "date": "2027-09-25",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-26",
+      "date": "2027-09-26",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-27",
+      "date": "2027-09-27",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-28",
+      "date": "2027-09-28",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-29",
+      "date": "2027-09-29",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-09-30",
+      "date": "2027-09-30",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-01",
-      "active_minutes": 459.01,
-      "events": 7066,
-      "sessions": 3032
+      "date": "2027-10-01",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-10-02",
-      "active_minutes": 221.05,
-      "events": 2270,
-      "sessions": 899
+      "date": "2027-10-02",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-10-03",
-      "active_minutes": 330.31,
-      "events": 7148,
-      "sessions": 2795
+      "date": "2027-10-03",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-10-04",
-      "active_minutes": 108.53,
-      "events": 1131,
-      "sessions": 424
+      "date": "2027-10-04",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-10-05",
-      "active_minutes": 72.16,
-      "events": 681,
-      "sessions": 264
+      "date": "2027-10-05",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-10-06",
+      "date": "2027-10-06",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-07",
-      "active_minutes": 346.14,
-      "events": 4695,
-      "sessions": 1817
+      "date": "2027-10-07",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-10-08",
-      "active_minutes": 82.0,
-      "events": 1172,
-      "sessions": 445
+      "date": "2027-10-08",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-10-09",
+      "date": "2027-10-09",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-10",
+      "date": "2027-10-10",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-11",
+      "date": "2027-10-11",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-12",
-      "active_minutes": 84.26,
-      "events": 758,
-      "sessions": 303
+      "date": "2027-10-12",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-10-13",
-      "active_minutes": 321.17,
-      "events": 3352,
-      "sessions": 1205
+      "date": "2027-10-13",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-10-14",
-      "active_minutes": 6.41,
-      "events": 46,
-      "sessions": 20
+      "date": "2027-10-14",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-10-15",
-      "active_minutes": 164.91,
-      "events": 2999,
-      "sessions": 1169
+      "date": "2027-10-15",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-10-16",
-      "active_minutes": 339.78,
-      "events": 12417,
-      "sessions": 5169
+      "date": "2027-10-16",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-10-17",
-      "active_minutes": 102.81,
-      "events": 1839,
-      "sessions": 732
+      "date": "2027-10-17",
+      "active_minutes": 0.0,
+      "events": 0,
+      "sessions": 0
     },
     {
-      "date": "2026-10-18",
+      "date": "2027-10-18",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-19",
+      "date": "2027-10-19",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-20",
+      "date": "2027-10-20",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-21",
+      "date": "2027-10-21",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-22",
+      "date": "2027-10-22",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-23",
+      "date": "2027-10-23",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-24",
+      "date": "2027-10-24",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-25",
+      "date": "2027-10-25",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-26",
+      "date": "2027-10-26",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-27",
+      "date": "2027-10-27",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-28",
+      "date": "2027-10-28",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-29",
+      "date": "2027-10-29",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-30",
+      "date": "2027-10-30",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-10-31",
+      "date": "2027-10-31",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-01",
+      "date": "2027-11-01",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-02",
+      "date": "2027-11-02",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-03",
+      "date": "2027-11-03",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-04",
+      "date": "2027-11-04",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-05",
+      "date": "2027-11-05",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-06",
+      "date": "2027-11-06",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-07",
+      "date": "2027-11-07",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-08",
+      "date": "2027-11-08",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-09",
+      "date": "2027-11-09",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-10",
+      "date": "2027-11-10",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-11",
+      "date": "2027-11-11",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-12",
+      "date": "2027-11-12",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-13",
+      "date": "2027-11-13",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-14",
+      "date": "2027-11-14",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-15",
+      "date": "2027-11-15",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-16",
+      "date": "2027-11-16",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-17",
+      "date": "2027-11-17",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-18",
+      "date": "2027-11-18",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-19",
+      "date": "2027-11-19",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-20",
+      "date": "2027-11-20",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-21",
+      "date": "2027-11-21",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-22",
+      "date": "2027-11-22",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-23",
+      "date": "2027-11-23",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-24",
+      "date": "2027-11-24",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-25",
+      "date": "2027-11-25",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-26",
+      "date": "2027-11-26",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-27",
+      "date": "2027-11-27",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-28",
+      "date": "2027-11-28",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-29",
+      "date": "2027-11-29",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-11-30",
+      "date": "2027-11-30",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-01",
+      "date": "2027-12-01",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-02",
+      "date": "2027-12-02",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-03",
+      "date": "2027-12-03",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-04",
+      "date": "2027-12-04",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-05",
+      "date": "2027-12-05",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-06",
+      "date": "2027-12-06",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-07",
+      "date": "2027-12-07",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-08",
+      "date": "2027-12-08",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-09",
+      "date": "2027-12-09",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-10",
+      "date": "2027-12-10",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-11",
+      "date": "2027-12-11",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-12",
+      "date": "2027-12-12",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-13",
+      "date": "2027-12-13",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-14",
+      "date": "2027-12-14",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-15",
+      "date": "2027-12-15",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-16",
+      "date": "2027-12-16",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-17",
+      "date": "2027-12-17",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-18",
+      "date": "2027-12-18",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-19",
+      "date": "2027-12-19",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-20",
+      "date": "2027-12-20",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-21",
+      "date": "2027-12-21",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-22",
+      "date": "2027-12-22",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-23",
+      "date": "2027-12-23",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-24",
+      "date": "2027-12-24",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-25",
+      "date": "2027-12-25",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-26",
+      "date": "2027-12-26",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-27",
+      "date": "2027-12-27",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-28",
+      "date": "2027-12-28",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-29",
+      "date": "2027-12-29",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-30",
+      "date": "2027-12-30",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-12-31",
       "active_minutes": 0.0,
       "events": 0,
       "sessions": 0
     }
   ],
-  "generated_at": "2026-12-31T09:00:04.334138+00:00"
+  "generated_at": "2027-01-01T09:00:04.305795+00:00"
 }
